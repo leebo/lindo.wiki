@@ -10,10 +10,11 @@
 > redis https://redis.io
 * sidekiq 后台任务 https://github.com/mperham/sidekiq
 * sidekiq-cron 后台定时任务 https://github.com/ondrejbartas/sidekiq-cron
-* mina 自动化部署工具 https://github.com/mina-deploy/mina
 * weixin_rails_middleware 微信公众号消息处理 https://github.com/lanrion/weixin_rails_middleware
 > 微信公众号api文档 https://mp.weixin.qq.com/wiki?t=resource/res_main&id=mp1445241432
 * weixin_authorize 微信高级接口功能 https://github.com/lanrion/weixin_authorize
 * wx_pay 微信支付接口 https://github.com/jasl/wx_pay
 > 微信支付文档 https://pay.weixin.qq.com/wiki/doc/api/jsapi.php?chapter=7_1
 * config 全局配置 https://github.com/railsconfig/config
+* rspec ruby测试 http://rspec.info/documentation/
+* mina 自动化部署工具 https://github.com/mina-deploy/mina
