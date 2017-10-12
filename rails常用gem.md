@@ -8,6 +8,7 @@
 * rest-client HTTP客户端 https://github.com/rest-client/rest-client
 * redis-rb Redis客户端 https://github.com/redis/redis-rb
 > redis https://redis.io
+* jbuilder DSL方式定义json结构 https://github.com/rails/jbuilder 
 * sidekiq 后台任务 https://github.com/mperham/sidekiq
 * sidekiq-cron 后台定时任务 https://github.com/ondrejbartas/sidekiq-cron
 * weixin_rails_middleware 微信公众号消息处理 https://github.com/lanrion/weixin_rails_middleware
