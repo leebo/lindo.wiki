@@ -1,4 +1,4 @@
-` 
+```
   field :code, type: String
 
   validates :code, uniqueness: { scope: :site,
@@ -17,4 +17,4 @@
       gen_code
     end
   end
-`
+```
